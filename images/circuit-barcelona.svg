@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="bcn-title">
+  <title id="bcn-title">Circuit de Barcelona-Catalunya Track Telemetry Map</title>
+  <defs>
+    <pattern id="bcnGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1b2029" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#0b0d11"/>
+  <rect width="640" height="360" fill="url(#bcnGrid)"/>
+  <!-- Barcelona-Catalunya 14-corner modern layout -->
+  <path d="M 140 232 L 470 232 L 496 220 L 502 198 C 512 150, 560 120, 526 98 C 492 78, 420 92, 396 122 L 372 154 C 362 164, 344 156, 342 138 L 338 106 C 334 86, 304 86, 294 106 L 266 156 C 254 174, 232 174, 212 162 L 154 128 C 132 116, 110 132, 122 154 L 146 188 L 116 206 C 102 216, 114 232, 140 232 Z" fill="none" stroke="#c8ff00" stroke-width="10" stroke-opacity="0.2" stroke-linejoin="round"/>
+  <path d="M 140 232 L 470 232 L 496 220 L 502 198 C 512 150, 560 120, 526 98 C 492 78, 420 92, 396 122 L 372 154 C 362 164, 344 156, 342 138 L 338 106 C 334 86, 304 86, 294 106 L 266 156 C 254 174, 232 174, 212 162 L 154 128 C 132 116, 110 132, 122 154 L 146 188 L 116 206 C 102 216, 114 232, 140 232 Z" fill="none" stroke="#f3f4f6" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Start/Finish Line -->
+  <line x1="305" y1="220" x2="305" y2="244" stroke="#ff1e2d" stroke-width="4"/>
+  <!-- Labels -->
+  <text x="518" y="216" fill="#ff4d5a" font-family="monospace" font-size="9">T1 ELF</text>
+  <text x="530" y="138" fill="#9ca3af" font-family="monospace" font-size="9">T3 CURVA RENAULT</text>
+  <text x="275" y="80" fill="#9ca3af" font-family="monospace" font-size="9">CAMPSA (T9)</text>
+  <text x="122" y="114" fill="#c8ff00" font-family="monospace" font-size="9">LA CAIXA (T10)</text>
+  <text x="86" y="254" fill="#9ca3af" font-family="monospace" font-size="9">FINAL SWEEPER (T13-14)</text>
+  <text x="24" y="34" fill="#8b95a5" font-family="monospace" font-size="11" letter-spacing="2">ESP // BARCELONA-CATALUNYA — 4.657 KM // 14 CORNERS</text>
+  <text x="24" y="336" fill="#c8ff00" font-family="monospace" font-size="10">ROTATING EUROPEAN CALENDAR HOST // BUILT 1991 // HIGH-DEGRADATION TARMAC</text>
+</svg>
