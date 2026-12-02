@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="chassis-title">
+  <title id="chassis-title">Formula 1 Carbon-Fibre Survival Cell and Halo Safety System</title>
+  <rect width="640" height="360" fill="#0b0d11"/>
+  <rect x="14" y="14" width="612" height="332" fill="none" stroke="#2a303c" stroke-width="1.5"/>
+  <text x="28" y="38" fill="#8b95a5" font-family="monospace" font-size="11" letter-spacing="2">SYS // 06 — MONOCOQUE &amp; FIA DRIVER PROTECTION</text>
+
+  <!-- Survival Cell -->
+  <path d="M 105 220 L 210 184 L 385 184 L 460 156 L 490 232 L 210 242 L 105 234 Z" fill="#171b24" stroke="#e5e7eb" stroke-width="2"/>
+  <!-- Crash Nose Cone -->
+  <path d="M 65 224 L 105 220 L 105 234 L 65 230 Z" fill="#ff1e2d"/>
+  <!-- Titanium Halo -->
+  <path d="M 248 184 C 266 136, 336 136, 368 184" fill="none" stroke="#c8ff00" stroke-width="6" stroke-linecap="round"/>
+  <line x1="298" y1="146" x2="298" y2="184" stroke="#c8ff00" stroke-width="4"/>
+  <!-- Roll Hoop -->
+  <polygon points="368,184 398,128 424,184" fill="#1f2937" stroke="#ff1e2d" stroke-width="2"/>
+  <!-- Driver Helmet Outline -->
+  <circle cx="328" cy="166" r="16" fill="#2a303c" stroke="#9ca3af" stroke-width="2"/>
+
+  <!-- Callout Lines -->
+  <line x1="298" y1="142" x2="220" y2="96" stroke="#c8ff00" stroke-width="1.5"/>
+  <text x="48" y="92" fill="#c8ff00" font-family="monospace" font-size="10">GRADE-5 TITANIUM HALO</text>
+  <text x="48" y="106" fill="#9ca3af" font-family="monospace" font-size="9">WITHSTANDS 12+ TONNES LOAD</text>
+
+  <line x1="398" y1="128" x2="455" y2="96" stroke="#ff1e2d" stroke-width="1.5"/>
+  <text x="462" y="92" fill="#ff4d5a" font-family="monospace" font-size="10">PRIMARY ROLL STRUCTURE</text>
+  <text x="462" y="106" fill="#9ca3af" font-family="monospace" font-size="9">AIRBOX &amp; CRASH PROTECTION</text>
+
+  <line x1="265" y1="240" x2="265" y2="278" stroke="#e5e7eb" stroke-width="1.5"/>
+  <text x="265" y="294" text-anchor="middle" fill="#e5e7eb" font-family="monospace" font-size="10">HONEYCOMB CARBON MONOCOQUE</text>
+  <text x="265" y="308" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="9">12-LAYER CARBON COMPOSITE + KEVLAR FUEL CELL</text>
+
+  <text x="85" y="264" text-anchor="middle" fill="#ff4d5a" font-family="monospace" font-size="9">DEFORMABLE NOSE CONE</text>
+</svg>
