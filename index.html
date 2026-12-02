@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="APEX//GRID - A simple Formula 1 fan website built with HTML5 and CSS3 for BTech Web Development Lab Assignment 5.">
+  <title>APEX//GRID - Formula 1 Fan Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Accessibility skip link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header and Navigation Bar (Flexbox) -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <a href="#home" class="logo">APEX<span>//</span>GRID</a>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#the-grid">The Grid</a></li>
+        <li><a href="#cars">Cars</a></li>
+        <li><a href="#circuits">Circuits</a></li>
+        <li><a href="#race-culture">Race Culture</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+
+      <a href="#the-grid" class="nav-btn">Explore the Grid</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <img
+        src="images/hero-f1.jpg"
+        alt="Formula 1 car speeding on a race track under night lights"
+        class="hero-bg"
+      >
+      <div class="hero-overlay">
+        <div class="container hero-content">
+          <p class="hero-kicker">Formula 1 Fan Guide &bull; 2025 Season</p>
+          <h1>Built for the Limit.</h1>
+          <p class="hero-text">
+            Every machine has a story. Every millisecond matters. Explore the cars, technology, circuits, and racing culture of Formula 1.
+          </p>
+          <div class="hero-buttons">
+            <a href="#the-grid" class="btn btn-red">Explore the Cars</a>
+            <a href="#comparison" class="btn btn-white">Discover the Grid</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2025 F1 Car Garage Section (CSS Grid) -->
+    <section id="the-grid" class="section section-light">
+      <div class="container">
+        <div class="section-heading">
+          <h2>2025 Formula 1 Cars</h2>
+          <p>
+            Meet all 10 teams and their race cars from the 2025 Formula 1 season, built under the 2022–2025 ground-effect aerodynamic rules.
+          </p>
+        </div>
+
+        <div class="car-grid">
+
+          <!-- 1. McLaren -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/car-mcl39.jpg"
+                alt="McLaren MCL39 Formula 1 car in papaya orange and black livery"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">2025 Season</span>
+              <h3>McLaren &mdash; MCL39</h3>
+              <p>
+                Powered by a Mercedes hybrid engine, the MCL39 focuses on strong cornering grip, neat sidepod airflow, and fast pace across all track types.
+              </p>
+              <a href="#team-mclaren" class="card-link">View Machine &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 2. Ferrari -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/car-sf25.jpg"
+                alt="Ferrari SF-25 Formula 1 car in red and black livery"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">2025 Season</span>
+              <h3>Ferrari &mdash; SF-25</h3>
+              <p>
+                Ferrari's 2025 car uses a pullrod front suspension layout to improve airflow under the car while running Ferrari's own 066/15 hybrid power unit.
+              </p>
+              <a href="#team-ferrari" class="card-link">View Machine &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 3. Red Bull Racing -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/car-rb21.jpg"
+                alt="Red Bull Racing RB21 Formula 1 car in dark navy blue, red, and yellow livery"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">2025 Season</span>
+              <h3>Red Bull Racing &mdash; RB21</h3>
+              <p>
+                Built with Honda RBPT power, the RB21 refines cooling and car balance so drivers can push hard on both slow street tracks and fast circuits.
+              </p>
+              <a href="#team-redbull" class="card-link">View Machine &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 4. Mercedes -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/car-w16.jpg"
+                alt="Mercedes W16 Formula 1 car in silver, black, and teal livery"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">2025 Season</span>
+              <h3>Mercedes &mdash; W16</h3>
+              <p>
+                The W16 features updated front and rear suspension parts aimed at making the car more predictable in low-speed corners and kinder to its tyres.
+              </p>
+              <a href="#team-mercedes" class="card-link">View Machine &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 5. Aston Martin -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/car-amr25.jpg"
+                alt="Aston Martin AMR25 Formula 1 car in British racing green and lime livery"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">2025 Season</span>
+              <h3>Aston Martin &mdash; AMR25</h3>
+              <p>
+                Designed at Silverstone with a Mercedes engine, the AMR25 reshapes the front wing and sidepods to guide cleaner air toward the rear floor.
+              </p>
+              <a href="#team-aston" class="card-link">View Machine &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 6. Williams -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/car-fw47.jpg"
+                alt="Williams FW47 Formula 1 car in royal blue livery"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">2025 Season</span>
+              <h3>Williams &mdash; FW47</h3>
+              <p>
+                Williams focuses on straight-line speed and weight savings in the FW47, pairing a lighter carbon body with Mercedes power unit and gearbox parts.
+              </p>
+              <a href="#team-williams" class="card-link">View Machine &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 7. Alpine -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/car-a525.jpg"
+                alt="Alpine A525 Formula 1 car in blue, pink, and black livery"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">2025 Season</span>
+              <h3>Alpine &mdash; A525</h3>
+              <p>
+                Alpine reduced the weight of its chassis and redesigned the nose and floor edges while continuing to use its Renault E-Tech RE25 engine.
+              </p>
+              <a href="#team-alpine" class="card-link">View Machine &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 8. Haas -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/car-vf25.jpg"
+                alt="Haas VF-25 Formula 1 car in white, black, and red livery"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">2025 Season</span>
+              <h3>Haas &mdash; VF-25</h3>
+              <p>
+                Built for steady race pace and better tyre life over long stints, the VF-25 uses a Ferrari 066/15 power unit and a slimmer engine cover.
+              </p>
+              <a href="#team-haas" class="card-link">View Machine &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 9. Racing Bulls -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/car-vcarb02.jpg"
+                alt="Racing Bulls VCARB 02 Formula 1 car in white and black livery"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">2025 Season</span>
+              <h3>Racing Bulls &mdash; VCARB 02</h3>
+              <p>
+                Racing Bulls updated its bodywork and cooling inlets around the Honda RBPT engine to compete strongly in tight midfield qualifying sessions.
+              </p>
+              <a href="#team-rb" class="card-link">View Machine &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 10. Sauber -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/car-c45.jpg"
+                alt="Sauber C45 Formula 1 car in bright green and black livery"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">2025 Season</span>
+              <h3>Sauber &mdash; C45</h3>
+              <p>
+                Built in Switzerland with Ferrari power, the C45 introduces a refreshed front suspension and rear diffuser setup for the 2025 season.
+              </p>
+              <a href="#team-sauber" class="card-link">View Machine &rarr;</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Inside the Machine Section (CSS Grid) -->
+    <section id="cars" class="section section-white">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Inside an F1 Car</h2>
+          <p>
+            A simple breakdown of the main parts that make a 2022–2025 era Formula 1 car fast, agile, and safe.
+          </p>
+        </div>
+
+        <div class="tech-grid">
+
+          <!-- A. Power Unit -->
+          <article class="tech-card">
+            <img
+              src="images/tech-power-unit.svg"
+              alt="Diagram of a Formula 1 V6 turbo hybrid power unit"
+              loading="lazy"
+            >
+            <div class="tech-body">
+              <h3>A. Power Unit</h3>
+              <p>
+                In the 2025 rules, F1 cars use a 1.6-litre V6 turbo engine combined with two electric systems: the <strong>MGU-K</strong> (captures energy when braking) and the <strong>MGU-H</strong> (captures heat from exhaust gases). Together with a battery pack, the system produces around 1,000 horsepower.
+              </p>
+            </div>
+          </article>
+
+          <!-- B. Aerodynamics -->
+          <article class="tech-card">
+            <img
+              src="images/tech-aero.svg"
+              alt="Diagram showing front wing, underfloor airflow, and rear wing on an F1 car"
+              loading="lazy"
+            >
+            <div class="tech-body">
+              <h3>B. Aerodynamics</h3>
+              <p>
+                F1 cars use airflow to push the tyres onto the track, which is called <strong>downforce</strong>. The front wing directs air around the tyres, tunnels under the floor pull the car down, and the rear wing adds grip. On straights, opening the DRS flap lowers air resistance (drag) for overtaking.
+              </p>
+            </div>
+          </article>
+
+          <!-- C. Tyres -->
+          <article class="tech-card">
+            <img
+              src="images/tech-tyres.svg"
+              alt="Diagram of Pirelli Soft, Medium, Hard, Intermediate, and Full Wet F1 tyres"
+              loading="lazy"
+            >
+            <div class="tech-body">
+              <h3>C. Tyres</h3>
+              <p>
+                Pirelli supplies three dry slick tyres: <strong>Soft (Red)</strong> for maximum grip but quick wear, <strong>Medium (Yellow)</strong> for balanced speed and life, and <strong>Hard (White)</strong> for long stints. In rain, grooved <strong>Intermediate (Green)</strong> tyres handle damp tracks while <strong>Full Wet (Blue)</strong> tyres clear heavy standing water.
+              </p>
+            </div>
+          </article>
+
+          <!-- D. Braking System -->
+          <article class="tech-card">
+            <img
+              src="images/tech-brakes.svg"
+              alt="Diagram of an F1 carbon brake disc and caliper"
+              loading="lazy"
+            >
+            <div class="tech-body">
+              <h3>D. Braking System</h3>
+              <p>
+                Formula 1 cars use lightweight carbon-fibre brake discs that heat up to around 1,000&deg;C during hard stops. They slow the car from over 300 km/h with forces up to 5G–6G, while the rear braking system also sends kinetic energy back into the hybrid battery.
+              </p>
+            </div>
+          </article>
+
+          <!-- E. Suspension -->
+          <article class="tech-card">
+            <img
+              src="images/tech-suspension.svg"
+              alt="Diagram of double-wishbone suspension connecting F1 wheels to the chassis"
+              loading="lazy"
+            >
+            <div class="tech-body">
+              <h3>E. Suspension</h3>
+              <p>
+                Carbon wishbones and pushrod or pullrod arms connect the wheels to springs and dampers hidden inside the chassis. Good suspension keeps all four tyres firmly planted on bumps and kerbs while holding the floor steady for smooth airflow.
+              </p>
+            </div>
+          </article>
+
+          <!-- F. Chassis and Safety -->
+          <article class="tech-card">
+            <img
+              src="images/tech-chassis.svg"
+              alt="Diagram of the F1 carbon monocoque survival cell and titanium Halo"
+              loading="lazy"
+            >
+            <div class="tech-body">
+              <h3>F. Chassis and Safety</h3>
+              <p>
+                The driver sits inside a strong carbon-fibre shell called a <strong>monocoque</strong>. It is paired with crushable front and side crash zones, wheel tethers, a fireproof fuel cell, and the titanium <strong>Halo</strong> bar above the cockpit that protects the driver's head.
+              </p>
+            </div>
+          </article>
+
+          <!-- G. Steering Wheel -->
+          <article class="tech-card tech-card-full">
+            <img
+              src="images/tech-steering.svg"
+              alt="Diagram of a Formula 1 steering wheel with display screen, buttons, and dials"
+              loading="lazy"
+            >
+            <div class="tech-body">
+              <h3>G. Steering Wheel</h3>
+              <p>
+                An F1 steering wheel works like a compact computer. It has shift lights along the top, a central screen showing lap times and gear numbers, gear paddles on the back, and over 20 buttons and dials so the driver can adjust brake balance, engine power modes, DRS, and radio communication while driving at high speed.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 2025 Team Comparison Table -->
+    <section id="comparison" class="section section-light">
+      <div class="container">
+        <div class="section-heading">
+          <h2>2025 Team Comparison</h2>
+          <p>
+            A side-by-side overview of all 10 teams competing in the 2025 Formula 1 season.
+          </p>
+        </div>
+
+        <div class="table-box">
+          <table class="team-table">
+            <thead>
+              <tr>
+                <th scope="col">Team Name</th>
+                <th scope="col">Car Model</th>
+                <th scope="col">Nationality</th>
+                <th scope="col">Power Unit (2025)</th>
+                <th scope="col">Livery Colours</th>
+                <th scope="col">Official Website</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr id="team-mclaren">
+                <td><strong>McLaren</strong></td>
+                <td>MCL39</td>
+                <td>United Kingdom</td>
+                <td>Mercedes-AMG F1 M16</td>
+                <td>Papaya Orange &amp; Black</td>
+                <td><a href="https://www.mclaren.com/racing/formula-1/" target="_blank" rel="noopener noreferrer">mclaren.com</a></td>
+              </tr>
+              <tr id="team-ferrari">
+                <td><strong>Ferrari</strong></td>
+                <td>SF-25</td>
+                <td>Italy</td>
+                <td>Ferrari 066/15</td>
+                <td>Red &amp; White</td>
+                <td><a href="https://www.ferrari.com/en-EN/formula1" target="_blank" rel="noopener noreferrer">ferrari.com</a></td>
+              </tr>
+              <tr id="team-redbull">
+                <td><strong>Red Bull Racing</strong></td>
+                <td>RB21</td>
+                <td>Austria</td>
+                <td>Honda RBPTH003</td>
+                <td>Dark Navy, Red &amp; Yellow</td>
+                <td><a href="https://www.redbullracing.com" target="_blank" rel="noopener noreferrer">redbullracing.com</a></td>
+              </tr>
+              <tr id="team-mercedes">
+                <td><strong>Mercedes</strong></td>
+                <td>W16</td>
+                <td>Germany</td>
+                <td>Mercedes-AMG F1 M16</td>
+                <td>Silver, Black &amp; Teal</td>
+                <td><a href="https://www.mercedesamgf1.com" target="_blank" rel="noopener noreferrer">mercedesamgf1.com</a></td>
+              </tr>
+              <tr id="team-aston">
+                <td><strong>Aston Martin</strong></td>
+                <td>AMR25</td>
+                <td>United Kingdom</td>
+                <td>Mercedes-AMG F1 M16</td>
+                <td>Racing Green &amp; Lime</td>
+                <td><a href="https://www.astonmartinf1.com" target="_blank" rel="noopener noreferrer">astonmartinf1.com</a></td>
+              </tr>
+              <tr id="team-williams">
+                <td><strong>Williams</strong></td>
+                <td>FW47</td>
+                <td>United Kingdom</td>
+                <td>Mercedes-AMG F1 M16</td>
+                <td>Royal Blue &amp; Navy</td>
+                <td><a href="https://www.williamsf1.com" target="_blank" rel="noopener noreferrer">williamsf1.com</a></td>
+              </tr>
+              <tr id="team-alpine">
+                <td><strong>Alpine</strong></td>
+                <td>A525</td>
+                <td>France</td>
+                <td>Renault E-Tech RE25</td>
+                <td>Blue, Pink &amp; Black</td>
+                <td><a href="https://www.alpinecars.com" target="_blank" rel="noopener noreferrer">alpinecars.com</a></td>
+              </tr>
+              <tr id="team-haas">
+                <td><strong>Haas</strong></td>
+                <td>VF-25</td>
+                <td>United States</td>
+                <td>Ferrari 066/15</td>
+                <td>White, Black &amp; Red</td>
+                <td><a href="https://www.haasf1team.com" target="_blank" rel="noopener noreferrer">haasf1team.com</a></td>
+              </tr>
+              <tr id="team-rb">
+                <td><strong>Racing Bulls</strong></td>
+                <td>VCARB 02</td>
+                <td>Italy</td>
+                <td>Honda RBPTH003</td>
+                <td>White, Blue &amp; Red</td>
+                <td><a href="https://www.visacashapprb.com" target="_blank" rel="noopener noreferrer">visacashapprb.com</a></td>
+              </tr>
+              <tr id="team-sauber">
+                <td><strong>Sauber</strong></td>
+                <td>C45</td>
+                <td>Switzerland</td>
+                <td>Ferrari 066/15</td>
+                <td>Neon Green &amp; Black</td>
+                <td><a href="https://www.sauber-group.com" target="_blank" rel="noopener noreferrer">sauber-group.com</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Famous Circuits Section (CSS Grid) -->
+    <section id="circuits" class="section section-white">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Famous F1 Circuits</h2>
+          <p>
+            Six historic race tracks that have shaped Formula 1. Note that F1 schedules change over time—for example, Spa-Francorchamps and Barcelona-Catalunya enter a rotating schedule from 2027.
+          </p>
+        </div>
+
+        <div class="circuit-grid">
+
+          <!-- 1. Monza -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/circuit-monza.jpg"
+                alt="Autodromo Nazionale Monza high-speed straight surrounded by trees"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">Italy</span>
+              <h3>Monza</h3>
+              <p class="circuit-meta">Length: 5.793 km &bull; Corners: 11 &bull; Built: 1922</p>
+              <p>
+                Known as the "Temple of Speed", Monza is famous for long straights where cars reach over 350 km/h. It has hosted the Italian Grand Prix almost every year since 1950.
+              </p>
+              <ul class="simple-list">
+                <li>Built in 110 days in 1922.</li>
+                <li>Home track for Ferrari's Tifosi fans.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 2. Monaco -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/circuit-monaco.jpg"
+                alt="Circuit de Monaco harbor street corner with red and white barriers"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">Monaco</span>
+              <h3>Circuit de Monaco</h3>
+              <p class="circuit-meta">Length: 3.337 km &bull; Corners: 19 &bull; First raced: 1929</p>
+              <p>
+                Held on city streets in Monte Carlo, Monaco is the shortest and tightest circuit in F1. Drivers race inches away from metal barriers with zero room for mistakes.
+              </p>
+              <ul class="simple-list">
+                <li>Features the slow Fairmont Hairpin and harbor tunnel.</li>
+                <li>Part of motorsport's famous Triple Crown.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 3. Silverstone -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/circuit-silverstone.jpg"
+                alt="Silverstone Circuit fast sweeping corners"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">United Kingdom</span>
+              <h3>Silverstone</h3>
+              <p class="circuit-meta">Length: 5.891 km &bull; Corners: 18 &bull; First F1 GP: 1950</p>
+              <p>
+                Built on a former World War II airfield, Silverstone hosted the very first Formula 1 World Championship race on May 13, 1950.
+              </p>
+              <ul class="simple-list">
+                <li>Famous for the high-speed Maggotts–Becketts–Chapel corners.</li>
+                <li>Called the Home of British Motor Racing.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 4. Spa-Francorchamps -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/circuit-spa.jpg"
+                alt="Spa-Francorchamps uphill Eau Rouge corner in Belgium"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">Belgium</span>
+              <h3>Spa-Francorchamps</h3>
+              <p class="circuit-meta">Length: 7.004 km &bull; Corners: 19 &bull; Conceived: 1921</p>
+              <p>
+                Spa is the longest track in Formula 1 and winds through the Ardennes forest. From 2027, it moves to a rotating calendar slot in odd-numbered years.
+              </p>
+              <ul class="simple-list">
+                <li>Home to the steep uphill Eau Rouge and Raidillon corners.</li>
+                <li>Known for unpredictable weather where one part rains while another is dry.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 5. Suzuka -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/circuit-suzuka.svg"
+                alt="Suzuka Circuit figure-eight track map"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">Japan</span>
+              <h3>Suzuka Circuit</h3>
+              <p class="circuit-meta">Length: 5.807 km &bull; Corners: 18 &bull; Built: 1962</p>
+              <p>
+                Built by Honda as a test track in 1962 and added to F1 in 1987, Suzuka is loved by drivers for its fast S-Curves and unforgiving gravel traps.
+              </p>
+              <ul class="simple-list">
+                <li>Only figure-eight circuit in F1 (with a crossover bridge).</li>
+                <li>Famous for the 130R high-speed left-hander.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 6. Barcelona-Catalunya -->
+          <article class="card">
+            <div class="card-img-box">
+              <img
+                src="images/circuit-barcelona.svg"
+                alt="Circuit de Barcelona-Catalunya track map"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="season-label">Spain</span>
+              <h3>Barcelona-Catalunya</h3>
+              <p class="circuit-meta">Length: 4.657 km &bull; Corners: 14 &bull; Built: 1991</p>
+              <p>
+                Opened in 1991, Barcelona has long been a favourite testing track because it mixes long straights with slow and fast corners. Following Madrid's Spanish GP arrival in 2026, it hosts races in rotating years.
+              </p>
+              <ul class="simple-list">
+                <li>High-grip rough tarmac wears down tyres quickly.</li>
+                <li>Great all-round test of car aerodynamics.</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Formula 1 Culture Section -->
+    <section id="race-culture" class="section section-light">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Formula 1 Race Culture</h2>
+          <p>
+            What happens beyond the car specs—from two-second pit stops to iconic driver rivalries and race-day strategy.
+          </p>
+        </div>
+
+        <div class="culture-grid">
+          <article class="culture-box">
+            <img
+              src="images/culture-pitstop.svg"
+              alt="Diagram showing a 2-second Formula 1 pit stop crew layout"
+              loading="lazy"
+            >
+            <div class="culture-body">
+              <h3>Pit-Stop Precision</h3>
+              <p>
+                Around 20 mechanics work together in perfect rhythm to lift the car, unbolt four tyres, fit fresh ones, and drop the car back down—often in about two seconds.
+              </p>
+            </div>
+          </article>
+
+          <article class="culture-box">
+            <img
+              src="images/culture-rivalry.svg"
+              alt="Graph comparing qualifying lap pace against race stint pace"
+              loading="lazy"
+            >
+            <div class="culture-body">
+              <h3>Qualifying vs. Race Day</h3>
+              <p>
+                Qualifying on Saturday is about one ultra-fast lap on low fuel. Sunday's Grand Prix is a long endurance battle where drivers carry heavy fuel and protect their tyres.
+              </p>
+            </div>
+          </article>
+
+          <article class="culture-text-card">
+            <h3>Legendary Rivalries</h3>
+            <p>
+              F1 history is packed with famous rivalries like Niki Lauda vs. James Hunt, Ayrton Senna vs. Alain Prost, and modern title battles like Lewis Hamilton vs. Max Verstappen.
+            </p>
+          </article>
+
+          <article class="culture-text-card">
+            <h3>Iconic Racing Moments</h3>
+            <p>
+              Rain-soaked drives, surprise midfield podiums, and championships decided on the final lap of the season keep fans hooked around the world.
+            </p>
+          </article>
+
+          <article class="culture-text-card">
+            <h3>How Teams Develop Cars</h3>
+            <p>
+              Teams never stop upgrading. Between races, engineers test new wings and floor shapes using computer simulations (CFD) and wind tunnels to shave off hundredths of a second.
+            </p>
+          </article>
+
+          <article class="culture-text-card">
+            <h3>Strategy &amp; Tyre Management</h3>
+            <p>
+              Choosing the right lap to pit—like an <em>undercut</em> (pitting early for fresh tyres) or <em>overcut</em> (staying out in clear air)—can win a race even without passing on track.
+            </p>
+          </article>
+        </div>
+
+        <!-- Helpful Beginner Glossary (Aside) -->
+        <aside class="glossary-box" aria-label="Quick F1 Terms">
+          <h3>Quick F1 Glossary</h3>
+          <div class="glossary-items">
+            <div>
+              <strong>Undercut:</strong> Pitting earlier than a rival to gain time on fresh tyres.
+            </div>
+            <div>
+              <strong>Dirty Air:</strong> Rough airflow behind another car that reduces grip.
+            </div>
+            <div>
+              <strong>Parc Ferm&eacute;:</strong> Rules locking car setups after qualifying until the race.
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About and Fan Contact Section -->
+    <section id="about" class="section section-white">
+      <div class="container contact-layout">
+
+        <div class="about-info">
+          <h2>About APEX//GRID</h2>
+          <p>
+            <strong>APEX//GRID</strong> is an independent student fan website created for a first-year BTech Web Development lab assignment (Assignment 5). It is built completely with semantic <strong>HTML5</strong> and <strong>CSS3</strong> without JavaScript or external frameworks.
+          </p>
+          <p>
+            The goal of this project is to demonstrate clean page structure, Flexbox navigation, CSS Grid galleries, responsive media queries, HTML5 form validation, and clear styling.
+          </p>
+        </div>
+
+        <div id="contact" class="form-box">
+          <h3>Join the Grid &mdash; Fan Contact Form</h3>
+          <form action="#contact" method="get">
+            <div class="form-group">
+              <label for="fan-name">Your Name *</label>
+              <input
+                type="text"
+                id="fan-name"
+                name="fan_name"
+                placeholder="Enter your full name"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="fan-email">Email Address *</label>
+              <input
+                type="email"
+                id="fan-email"
+                name="fan_email"
+                placeholder="you@example.com"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="fav-team">Favourite F1 Team *</label>
+              <select id="fav-team" name="fav_team" required>
+                <option value="">-- Choose a Team --</option>
+                <option value="mclaren">McLaren (MCL39)</option>
+                <option value="ferrari">Ferrari (SF-25)</option>
+                <option value="redbull">Red Bull Racing (RB21)</option>
+                <option value="mercedes">Mercedes (W16)</option>
+                <option value="aston">Aston Martin (AMR25)</option>
+                <option value="williams">Williams (FW47)</option>
+                <option value="alpine">Alpine (A525)</option>
+                <option value="haas">Haas (VF-25)</option>
+                <option value="rb">Racing Bulls (VCARB 02)</option>
+                <option value="sauber">Sauber (C45)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="fav-circuit">Favourite Circuit *</label>
+              <select id="fav-circuit" name="fav_circuit" required>
+                <option value="">-- Choose a Circuit --</option>
+                <option value="monza">Monza (Italy)</option>
+                <option value="monaco">Monaco (Monaco)</option>
+                <option value="silverstone">Silverstone (UK)</option>
+                <option value="spa">Spa-Francorchamps (Belgium)</option>
+                <option value="suzuka">Suzuka (Japan)</option>
+                <option value="barcelona">Barcelona-Catalunya (Spain)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="fan-message">Message *</label>
+              <textarea
+                id="fan-message"
+                name="fan_message"
+                rows="4"
+                placeholder="Write your thoughts about Formula 1..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-red">Join the Grid</button>
+            <p class="form-note">
+              Note: This is a static HTML5/CSS3 student project form. Required fields are checked by your browser, and data is not saved to a database.
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer (Flexbox) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <a href="#home" class="logo">APEX<span>//</span>GRID</a>
+          <p>
+            A clean, student-made Formula 1 fan website built using only HTML5 and CSS3 for BTech Web Development Lab Assignment 5.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#the-grid">The Grid (2025 Cars)</a></li>
+            <li><a href="#cars">Inside an F1 Car</a></li>
+            <li><a href="#comparison">Team Comparison</a></li>
+            <li><a href="#circuits">Circuits</a></li>
+            <li><a href="#race-culture">Race Culture</a></li>
+            <li><a href="#contact">Contact Form</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-social">
+          <h4>Follow Motorsport</h4>
+          <a href="#contact" class="footer-contact">Go to Contact Form &rarr;</a>
+          <div class="icon-links">
+            <a href="https://www.formula1.com" target="_blank" rel="noopener noreferrer" aria-label="Formula 1 Official Website">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
+              </svg>
+            </a>
+            <a href="https://www.fia.com" target="_blank" rel="noopener noreferrer" aria-label="FIA Official Website">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/>
+                <line x1="4" y1="22" x2="4" y2="15"/>
+              </svg>
+            </a>
+            <a href="#home" aria-label="Back to Top">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="18 15 12 9 6 15"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025–2026 APEX//GRID &mdash; BTech Web Development Lab Assignment 5.</p>
+        <p>Independent fan-made educational project. Not affiliated with Formula 1 or any racing team.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

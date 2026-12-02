@@ -1,0 +1,781 @@
+/* ==========================================================================
+   APEX//GRID - Simple Light Theme Stylesheet (HTML5 & CSS3 Lab Assignment)
+   Clean white background, dark grey text, light grey sections, red accents.
+   ========================================================================== */
+
+/* 1. CSS Variables (:root) */
+:root {
+  --bg-white: #ffffff;
+  --bg-light: #f4f6f8;
+  --bg-footer: #eef1f4;
+  --text-dark: #222222;
+  --text-body: #4a5568;
+  --text-muted: #6b7280;
+  --accent-red: #d61f2c;
+  --accent-red-dark: #b31722;
+  --border-color: #dcdcdc;
+  --font-main: "Segoe UI", Arial, Helvetica, sans-serif;
+  --transition-speed: 0.25s ease;
+}
+
+/* 2. Basic Reset & Page Defaults */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: var(--font-main);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-dark);
+  background-color: var(--bg-white);
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Accessibility Skip Link */
+.skip-link {
+  position: fixed;
+  top: -80px;
+  left: 16px;
+  background-color: var(--accent-red);
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  z-index: 2000;
+  transition: top var(--transition-speed);
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+/* Reusable Container & Section Spacing */
+.container {
+  width: 90%;
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 64px 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.section-white {
+  background-color: var(--bg-white);
+}
+
+.section-light {
+  background-color: var(--bg-light);
+}
+
+.section-heading {
+  margin-bottom: 36px;
+  max-width: 720px;
+}
+
+.section-heading h2 {
+  font-size: 2rem;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+  border-left: 4px solid var(--accent-red);
+  padding-left: 12px;
+}
+
+.section-heading p {
+  color: var(--text-body);
+  font-size: 1rem;
+}
+
+/* 3. Sticky Header & Navigation Bar (Flexbox) */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--bg-white);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 14px 0;
+}
+
+.logo {
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: var(--text-dark);
+  white-space: nowrap;
+}
+
+.logo span {
+  color: var(--accent-red);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.nav-links a {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-body);
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+  transition: color var(--transition-speed), border-color var(--transition-speed);
+}
+
+.nav-links a:hover {
+  color: var(--accent-red);
+  border-bottom-color: var(--accent-red);
+}
+
+.nav-btn {
+  background-color: var(--accent-red);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 9px 16px;
+  border-radius: 5px;
+  white-space: nowrap;
+  transition: background-color var(--transition-speed);
+}
+
+.nav-btn:hover {
+  background-color: var(--accent-red-dark);
+}
+
+/* 4. Hero Section & Keyframe Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero {
+  position: relative;
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: #1a1d24;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 72px 0;
+  background: rgba(15, 18, 24, 0.62);
+}
+
+.hero-content {
+  color: #ffffff;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.hero-kicker {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #f3f4f6;
+  margin-bottom: 10px;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+
+.hero-text {
+  font-size: 1.08rem;
+  max-width: 560px;
+  color: #e5e7eb;
+  margin-bottom: 24px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Standard Buttons */
+.btn {
+  display: inline-block;
+  padding: 11px 22px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 5px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: background-color var(--transition-speed), color var(--transition-speed), transform var(--transition-speed);
+}
+
+.btn-red {
+  background-color: var(--accent-red);
+  color: #ffffff;
+}
+
+.btn-red:hover {
+  background-color: var(--accent-red-dark);
+  transform: translateY(-2px);
+}
+
+.btn-white {
+  background-color: #ffffff;
+  color: var(--text-dark);
+}
+
+.btn-white:hover {
+  background-color: #f0f0f0;
+  transform: translateY(-2px);
+}
+
+/* 5. Car Garage & Circuit Cards (CSS Grid) */
+.car-grid,
+.circuit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform var(--transition-speed), box-shadow var(--transition-speed), border-color var(--transition-speed);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #b5b5b5;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-img-box {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background-color: #e5e7eb;
+}
+
+.card-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-box img {
+  transform: scale(1.04);
+}
+
+.card-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.season-label {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent-red);
+  background-color: #fdecee;
+  padding: 3px 9px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.card-body h3 {
+  font-size: 1.2rem;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  font-size: 0.93rem;
+  color: var(--text-body);
+  margin-bottom: 14px;
+}
+
+.card-link {
+  margin-top: auto;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--accent-red);
+  transition: color var(--transition-speed);
+}
+
+.card-link:hover {
+  color: var(--accent-red-dark);
+  text-decoration: underline;
+}
+
+.circuit-meta {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.simple-list {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid #eeeeee;
+  font-size: 0.88rem;
+  color: var(--text-body);
+  list-style: disc;
+  padding-left: 18px;
+}
+
+.simple-list li {
+  margin-bottom: 4px;
+}
+
+/* 6. Inside an F1 Car Section (CSS Grid) */
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.tech-card {
+  background-color: var(--bg-light);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: border-color var(--transition-speed), transform var(--transition-speed);
+}
+
+.tech-card:hover {
+  border-color: var(--accent-red);
+  transform: translateY(-2px);
+}
+
+.tech-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tech-card-full {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+.tech-card-full img {
+  border-bottom: none;
+  border-right: 1px solid var(--border-color);
+  height: 100%;
+}
+
+.tech-body {
+  padding: 20px;
+}
+
+.tech-body h3 {
+  font-size: 1.2rem;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.tech-body p {
+  font-size: 0.94rem;
+  color: var(--text-body);
+}
+
+/* 7. Team Comparison Table */
+.table-box {
+  width: 100%;
+  overflow-x: auto;
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.team-table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.team-table thead th {
+  background-color: #ebedf0;
+  color: var(--text-dark);
+  font-size: 0.9rem;
+  padding: 13px 16px;
+  border-bottom: 2px solid var(--accent-red);
+}
+
+.team-table tbody td {
+  padding: 12px 16px;
+  font-size: 0.93rem;
+  color: var(--text-body);
+  border-bottom: 1px solid #eeeeee;
+}
+
+.team-table tbody tr {
+  transition: background-color var(--transition-speed);
+}
+
+.team-table tbody tr:hover,
+.team-table tbody tr:target {
+  background-color: #fdecee;
+}
+
+.team-table a {
+  color: var(--accent-red);
+  font-weight: 600;
+}
+
+.team-table a:hover {
+  text-decoration: underline;
+}
+
+/* 8. Race Culture Section */
+.culture-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.culture-box {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.culture-box img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.culture-body {
+  padding: 20px;
+}
+
+.culture-body h3,
+.culture-text-card h3 {
+  font-size: 1.18rem;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.culture-body p,
+.culture-text-card p {
+  font-size: 0.94rem;
+  color: var(--text-body);
+}
+
+.culture-text-card {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-red);
+  border-radius: 6px;
+  padding: 20px;
+}
+
+.glossary-box {
+  margin-top: 28px;
+  padding: 20px 24px;
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.glossary-box h3 {
+  font-size: 1.15rem;
+  margin-bottom: 12px;
+  color: var(--text-dark);
+}
+
+.glossary-items {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  font-size: 0.92rem;
+  color: var(--text-body);
+}
+
+.glossary-items strong {
+  color: var(--accent-red);
+}
+
+/* 9. About & Fan Contact Form */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.about-info h2 {
+  font-size: 1.9rem;
+  margin-bottom: 14px;
+  border-left: 4px solid var(--accent-red);
+  padding-left: 12px;
+}
+
+.about-info p {
+  color: var(--text-body);
+  margin-bottom: 14px;
+}
+
+.form-box {
+  background-color: var(--bg-light);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 26px;
+}
+
+.form-box h3 {
+  font-size: 1.3rem;
+  margin-bottom: 18px;
+  color: var(--text-dark);
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: var(--font-main);
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  background-color: var(--bg-white);
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  transition: border-color var(--transition-speed);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--accent-red);
+}
+
+.form-note {
+  margin-top: 10px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+/* 10. Footer (Flexbox) */
+.site-footer {
+  background-color: var(--bg-footer);
+  border-top: 1px solid var(--border-color);
+  padding: 44px 0 24px;
+  color: var(--text-body);
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.footer-about {
+  max-width: 320px;
+}
+
+.footer-about p {
+  margin-top: 10px;
+  font-size: 0.92rem;
+}
+
+.footer-links h4,
+.footer-social h4 {
+  font-size: 1rem;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+  font-size: 0.92rem;
+}
+
+.footer-links a:hover,
+.footer-contact:hover {
+  color: var(--accent-red);
+  text-decoration: underline;
+}
+
+.footer-contact {
+  display: inline-block;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--accent-red);
+  margin-bottom: 12px;
+}
+
+.icon-links {
+  display: flex;
+  gap: 10px;
+}
+
+.icon-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  color: var(--text-dark);
+  transition: border-color var(--transition-speed), color var(--transition-speed);
+}
+
+.icon-links a:hover {
+  border-color: var(--accent-red);
+  color: var(--accent-red);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  padding-top: 18px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* 11. Responsive Media Queries */
+
+/* Tablet & Small Laptop (<= 900px) */
+@media (max-width: 900px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    padding-top: 10px;
+    border-top: 1px solid #eeeeee;
+    gap: 14px;
+  }
+
+  .car-grid,
+  .circuit-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tech-card-full {
+    grid-column: span 2;
+    grid-template-columns: 1fr;
+  }
+
+  .tech-card-full img {
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .glossary-items,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile Screens (<= 600px) */
+@media (max-width: 600px) {
+  .section {
+    padding: 44px 0;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .car-grid,
+  .circuit-grid,
+  .tech-grid,
+  .culture-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tech-card-full {
+    grid-column: span 1;
+  }
+
+  .hero-buttons .btn,
+  .form-box .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
